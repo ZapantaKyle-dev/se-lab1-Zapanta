@@ -30,3 +30,6 @@ Python 3.12.10
 b26542a094470aaf60ce086474e7ff20588b3d0f
 x64
 ```
+
+# Reflection
+**This activity helped me understand how to set up my development environment and use tools like Git, Python, and VS Code. I also learned that AI can help with coding, but I should still check and test the code myself to make sure it works correctly. Overall, this activity gave me a better understanding of the basic workflow used in software development.**
